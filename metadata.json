@@ -1,0 +1,6 @@
+{
+  "name": "OptiScan Vision",
+  "description": "Real-time AI camera object detection, OCR, product specifications, estimated pricing, object comparison, and multilingual voice assistant.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
